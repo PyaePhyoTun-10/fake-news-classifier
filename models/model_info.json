@@ -1,0 +1,88 @@
+{
+  "trained_at": "2026-12-06 18:14",
+  "dataset": {
+    "raw_files": [
+      "True.csv",
+      "Fake.csv"
+    ],
+    "raw_real": 21417,
+    "raw_fake": 23481,
+    "train": 27177,
+    "validation": 5824,
+    "test": 5824
+  },
+  "vectorizer": {
+    "file": "tfidf_vectorizer.joblib",
+    "vocabulary": 50000,
+    "config": {
+      "max_features": 50000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2
+    }
+  },
+  "models": {
+    "nb": {
+      "name": "Naive Bayes",
+      "file": "naive_bayes.joblib",
+      "best_params": {
+        "alpha": 0.1
+      },
+      "cv_f1": 0.9614,
+      "validation": {
+        "accuracy": 0.9533,
+        "precision": 0.9653,
+        "recall": 0.9474,
+        "f1": 0.9563
+      },
+      "test": {
+        "accuracy": 0.9586,
+        "precision": 0.9662,
+        "recall": 0.9567,
+        "f1": 0.9614
+      }
+    },
+    "lr": {
+      "name": "Logistic Regression",
+      "file": "logistic_regression.joblib",
+      "best_params": {
+        "C": 10.0
+      },
+      "cv_f1": 0.9892,
+      "validation": {
+        "accuracy": 0.9899,
+        "precision": 0.9889,
+        "recall": 0.9924,
+        "f1": 0.9906
+      },
+      "test": {
+        "accuracy": 0.99,
+        "precision": 0.9858,
+        "recall": 0.9959,
+        "f1": 0.9908
+      }
+    },
+    "svm": {
+      "name": "Linear SVM",
+      "file": "linear_svm.joblib",
+      "best_params": {
+        "C": 1.0
+      },
+      "cv_f1": 0.9906,
+      "validation": {
+        "accuracy": 0.9907,
+        "precision": 0.992,
+        "recall": 0.9908,
+        "f1": 0.9914
+      },
+      "test": {
+        "accuracy": 0.9923,
+        "precision": 0.9911,
+        "recall": 0.9946,
+        "f1": 0.9928
+      }
+    }
+  }
+}

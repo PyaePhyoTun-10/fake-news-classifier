@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,cv_f1,best_params
+Naive Bayes,0.9586,0.9662,0.9567,0.9614,0.9614,{'alpha': 0.1}
+Logistic Regression,0.99,0.9858,0.9959,0.9908,0.9892,{'C': 10.0}
+Linear SVM,0.9923,0.9911,0.9946,0.9928,0.9906,{'C': 1.0}
